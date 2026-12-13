@@ -1,0 +1,5 @@
+model,group_cv_rmse_mpa,group_cv_mae_mpa,group_cv_r2,random_cv_rmse_mpa,random_cv_r2
+Physics (Abrams+Age),8.705,6.021,0.7129,8.712,0.7124
+Ridge Regression,10.319,8.207,0.5965,10.316,0.5968
+Random Forest,6.227,4.504,0.8531,4.898,0.9091
+Gradient Boosting,6.007,4.296,0.8633,4.407,0.9264

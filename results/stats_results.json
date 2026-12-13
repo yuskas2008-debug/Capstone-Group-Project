@@ -1,0 +1,63 @@
+{
+  "n_age_28": 416,
+  "shapiro_wilk_28d": {
+    "W": 0.9685,
+    "p_value": 8.299973083260004e-08
+  },
+  "superplasticizer_28d": {
+    "n_with": 309,
+    "mean_with_mpa": 37.763,
+    "std_with_mpa": 15.005,
+    "median_with_mpa": 36.8,
+    "n_without": 107,
+    "mean_without_mpa": 32.079,
+    "std_without_mpa": 11.368,
+    "median_without_mpa": 31.45,
+    "mann_whitney_U": 20652.5,
+    "mann_whitney_p": 0.00012095965680719943,
+    "welch_t": 4.0849,
+    "welch_p": 5.9980532650677985e-05
+  },
+  "scm_28d": {
+    "n_with": 337,
+    "mean_with_mpa": 36.181,
+    "std_with_mpa": 13.993,
+    "n_without": 79,
+    "mean_without_mpa": 36.81,
+    "std_without_mpa": 15.932,
+    "mann_whitney_U": 13694.5,
+    "mann_whitney_p": 0.6908705864196998,
+    "welch_t": -0.3229,
+    "welch_p": 0.7474240495102766
+  },
+  "spearman_28d": {
+    "cement": {
+      "rho": 0.6427,
+      "p_value": 7.717508096031969e-50
+    },
+    "slag": {
+      "rho": 0.1574,
+      "p_value": 0.0012778909236351955
+    },
+    "fly_ash": {
+      "rho": -0.2296,
+      "p_value": 2.228463962458042e-06
+    },
+    "water": {
+      "rho": -0.3394,
+      "p_value": 1.1269772714850084e-12
+    },
+    "superplasticizer": {
+      "rho": 0.1754,
+      "p_value": 0.000324545045873758
+    },
+    "w_c_ratio": {
+      "rho": -0.6854,
+      "p_value": 5.288863991020424e-59
+    },
+    "w_b_ratio": {
+      "rho": -0.7917,
+      "p_value": 1.2031393073302628e-90
+    }
+  }
+}

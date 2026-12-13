@@ -1,0 +1,37 @@
+{
+  "abrams_28d_wc": {
+    "A": 73.3595,
+    "A_err": 2.6194,
+    "B": 2.5086,
+    "B_err": 0.1279,
+    "r2": 0.4714,
+    "rmse_mpa": 10.4303
+  },
+  "abrams_28d_wb": {
+    "A": 138.0859,
+    "A_err": 6.7674,
+    "B": 19.8837,
+    "B_err": 2.369,
+    "r2": 0.6317,
+    "rmse_mpa": 8.7057
+  },
+  "hydration_ode_summary": {
+    "n_longitudinal_mixes": 93,
+    "median_rmse_n1_mpa": 3.277,
+    "median_rmse_n2_mpa": 2.07,
+    "median_rmse_free_mpa": 1.349,
+    "median_bic_n1": 15.491,
+    "median_bic_n2": 10.588,
+    "median_bic_free": 7.819,
+    "median_n_free": 5.0,
+    "n_free_hit_upper_bound": 47,
+    "pct_free_hit_upper_bound": 50.5,
+    "n_free_hit_finf_bound": 0,
+    "n_portland_mixes": 17,
+    "median_k_portland": 0.1576,
+    "n_scm_mixes": 76,
+    "median_k_scm": 0.1358,
+    "k_mann_whitney_U": 783.0,
+    "k_mann_whitney_p": 0.1748325983082768
+  }
+}

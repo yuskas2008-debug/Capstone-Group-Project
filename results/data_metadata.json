@@ -1,0 +1,16 @@
+{
+  "n_raw_rows": 1030,
+  "n_missing_values": 0,
+  "n_exact_duplicates_removed": 25,
+  "n_after_exact_dedup": 1005,
+  "n_replicate_feature_groups": 9,
+  "mean_replicate_std_mpa": 5.9909,
+  "median_replicate_std_mpa": 3.135,
+  "max_replicate_std_mpa": 23.3345,
+  "n_unique_points": 992,
+  "n_unique_mixes": 427,
+  "n_unique_rounded_mixes": 355,
+  "n_samples_age_28": 416,
+  "n_mixes_ge_4_ages": 132,
+  "n_mixes_ge_5_ages": 93
+}
