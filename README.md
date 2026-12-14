@@ -40,8 +40,6 @@ This repository provides a fully reproducible computational physics, chemistry, 
 ├── tests/
 │   └── test_pipeline.py      # 7 pytest unit and numerical verification tests
 ├── results/                  # Generated tables, JSON metrics, and PDF figures (reproduced by Snakemake)
-└── paper/
-    └── main.tex              # Short scientific paper (LaTeX source using official UFAZ template)
 ```
 
 ## Setup & Reproduction
